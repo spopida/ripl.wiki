@@ -11,4 +11,4 @@ I do not claim that this is the best or only way to approach these concepts.  I'
 
 In my experience, the styles bulleted above are natural bedfellows which, when combined, are complimentary and produce a very powerful set of features.
 
-Adrian Hall, Q4 2022
+*Adrian Hall, Q4 2022*
